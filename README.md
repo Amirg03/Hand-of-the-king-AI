@@ -35,6 +35,8 @@ The search simulates candidate moves and the opponent's responses. At the depth 
 
 To add an agent, expose `get_move(cards, player1, player2)` from a Python module at the repository root. Return the board position of a legal target for Varys and pass the module name to `--player1` or `--player2`.
 
-## Credits
+## Project background
 
-Thanks to [AmirHossein Yaghtin](https://github.com/AmirHosseinYaghtin) for the [fork README and its visual introduction](https://github.com/AmirHosseinYaghtin/hand-of-the-king-AI#readme), which informed this guide. Game of Thrones: Hand of the King is the game this project studies. The artwork above is the win screen already included in this repository.
+Amir Ghaemi and AmirHossein Yaghtin developed the project concept and planned the documentation together. Our goal was to make it easy to run a match, compare agents on the same board, and understand how each agent chooses a move.
+
+The image above is the win screen included with the project.
